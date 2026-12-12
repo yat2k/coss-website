@@ -121,6 +121,7 @@
 }
 
 .nav-toggle {
+  margin-left: auto;
   display: none;
   align-items: center;
   justify-content: center;

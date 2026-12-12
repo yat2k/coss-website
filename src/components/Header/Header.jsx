@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import './Header.css'
-import logo from '../../assets/COSS-logo.jpg'
+// import logo from '../../assets/COSS-logo.jpg'
 
 export default function Header() {
   const location = useLocation()
@@ -16,9 +16,11 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container header-inner">
+        {/* Logo temporarily hidden.
         <Link to="/" className="brand" aria-label="Cambridge Ophthalmology Student Society">
           <img src={logo} alt="COSS logo" className="brand-logo" />
         </Link>
+        */}
 
         <button
           type="button"
